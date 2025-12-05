@@ -1,0 +1,30 @@
+{
+  "name": "freshdesk-downloader",
+  "version": "1.0.0",
+  "description": "Baixa todos os tickets (abertos e fechados) da API do Freshdesk e salva em arquivo TXT formatado",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node --esm src/index.ts",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "freshdesk",
+    "api",
+    "tickets",
+    "downloader"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
